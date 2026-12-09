@@ -4,7 +4,7 @@ module.exports = {
     endpoint: process.env.RENOVATE_ENDPOINT,
 
     // 実行元のリポジトリだけを更新
-    repositories: [process.env.GITEA_REPOSITORY],
+    repositories: ["neodyland/tksm-ndy-mc-proj-web"],
 
     onboarding: true,
     requireConfig: false,
