@@ -1,4 +1,4 @@
-
+console.log(process.env.GITEA_REPOSITORY);
 module.exports = {
     platform: "gitea",
     endpoint: process.env.RENOVATE_ENDPOINT,
