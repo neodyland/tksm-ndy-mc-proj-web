@@ -1,4 +1,4 @@
 https://mc.neody.ad.jp
 のコード
 
-楽しいね
+楽しいね。
